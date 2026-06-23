@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&family=Rubik+Dirt&display=swap"
+        rel="stylesheet">
+
+    <!-- font awesome 4 cdn link copy  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a class="logo" href="index.html"><img src="images/rajasthan-vidyapeeth-university-1-modified.png" alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <!-- font awesome 4 icons copy and where to wants to paste yaa close  -->
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <!-- font awesome 4 icon menu bars -->
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1 class="hading"> Welcome To Our University Blog </h1>
+    </section>
+
+    <!-- blog page content -->
+
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="images/certificate.jpg" alt="certificate">
+                <h2>Welcome To Our University Blog </h2>
+                <p>Janardan Rai Nagar Rajasthan Vidyapeeth University  is a Deemed University located in the city of Udaipur, Rajasthan. The University is registered under the Rajasthan Society Registration Act No. 28 that came into practice in 1958. JRNRVU was established in the year 1937 and since then offers various UG, PG and Diploma courses to the candidates.
+
+                    Janardan Rai Nagar Rajasthan University(JRNRVU) is located in Udaipur. It offers B.A, M.A, B.Com, M.Com, BSW, BBA, BBM, BCA, MBA, MCA and MSW at UG, PG, and Diploma levels. JRNRVU also offers PGDCA through distance learning.
+                    
+                    A 10th pass is required for Diploma programs while a 10+2 pass with relevant subjects is desired for UG courses.
+                    Janardan Rai Nagar Rajasthan Vidyapeeth University A Bachelor’s degree in the relevant discipline is mandatory for PG programs.
+                    Apart from the regular courses, the university also offers Lateral Entry admission to B.Tech and MCA.
+                    Admissions will be done on the basis of Entrance Test or Group Discussion or Personal Interview or Merit list in the qualifying examination followed by counselling.
+                    Preference will be given to State and National entrance scores at the time of admission to professional courses such as B.Tech, MBA and MCA.
+                    Janardan Rai Nagar Vidyapeeth University Application Form are available on the official website of University</p>
+                <br>
+                <p>Undergraduate Admission
+                    The University offers B.Tech, BBA, BCA / BCA (Lateral), B.A, B.Com, BSW, BAP and BCP program at the Undergraduate level. Admission to these courses will on the basis of marks acquired by the candidate in 10+2 in any discipline.
+                    
+                    Candidates applying for B.Tech course must have passed 10+2 with Physics Chemistry and Mathematics as main subjects.
+                    To apply for Diploma in Engineering a candidate must pass 10th with minimum required aggregate in Mathematics and Science.
+                    For B.Tech program selection is entirely based on the merit followed by the Counselling.
+                    Admission to Diploma, BCA / BCA (Lateral), B.A, B.Com, BSW, BAP, BCP courses will be done on the basis of marks secured in the Entrance test / Group Discussion / Personal Interview / Merit list.</p>
+                <br>
+                <p>Postgraduate Admission
+                    JRNRVU offers MBA, MCA / MCA (Lateral), PGDCA, M.Sc, M.A, M.Com and MSW courses at the Postgraduate level. Applying candidate must have obtained a Bachelor’s degree in the relevant discipline from a recognized University / Institute.
+                    
+                    Selection to certain PG courses is made on the basis of Entrance test / Group Discussion / Personal Interview / Merit list.
+                    Admission to MBA course will be on the basis of marks obtained by the candidate in graduation.</p>
+                <br>
+                <p>Janardan Rai Nagar Rajasthan Vidyapeeth University Facilities
+                    Library : The Institute has a well stocked and spacious library with more than 10,000 books. There are collection of books by Indian and Foreign authors on various functional areas of Paramedical Science, IT and Management. The University library has a collection of Dictionaries, Encyclopedia and Journals.
+                    Hostel : The Institute provides separate hostel facility for boys and girls. All hostels are facilitated with modern amenities like 24 hours security, mineral water, common – reading room, indoor games and telephone to ensure comfortable and homely stay for students.</p>
+
+                <div class="contact-col">
+                    <h3>Leave a comment</h3>
+                    <form id="commentForm">
+                        <input type="text" id="cname" class="form-control" placeholder="name" required pattern="[A-Za-z\s]+"
+                        title="Please enter text only (letters and spaces)">
+                        <input type="email" id="cemail" placeholder="Enter Email address">
+                        <textarea id="ccomment" rows="8" placeholder="Your Comment" required></textarea>
+                        <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                    </form>
+                    <p id="commentStatus" style="margin-top:10px; font-weight:600;"></p>
+
+                </div>
+
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Business Analytics</span>
+                    <span>23</span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>23</span>
+                </div>
+                <div>
+                    <span>Computer Science</span>
+                    <span>34</span>
+                </div>
+                <div>
+                    <span>python</span>
+                    <span>42</span>
+                </div>
+                <div>
+                    <span>Java</span>
+                    <span>23</span>
+                </div>
+                <div>
+                    <span>PHP</span>
+                    <span>23</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>colleges serve as important institutions for higher education, providing students with  the opportunity to pursue their academic interests, gain knowledge and skills, and prepare for their future careers. They foster intellectual growth, critical thinking
+            and personal development, while also creating a vibrant community of students and scholars.</p>
+            <a href="https://www.bing.com/ck/a?!&&p=9bbf084e33845a36JmltdHM9MTY4NzEzMjgwMCZpZ3VpZD0yYjk2ZjlmNi02MTkxLTZhNDQtMmE1MS1lYjVjNjAyMzZiY2MmaW5zaWQ9NTIzMQ&ptn=3&hsh=3&fclid=2b96f9f6-6191-6a44-2a51-eb5c60236bcc&psq=rajasthan+vidyapeeth+university+&u=a1aHR0cHM6Ly9jb2xsZWdlZHVuaWEuY29tL3VuaXZlcnNpdHkvMjU4MTMtamFuYXJkYW4tcmFpLW5hZ2FyLXJhamFzdGhhbi12aWR5YXBlZXRoLXVuaXZlcnNpdHktanJucnZ1LXVkYWlwdXI&ntb=1" class="hero-btn">Visit Us To Know More</a>
+
+            <div class="icons">
+                <i><a href="https://www.facebook.com/jrnrvuniversity?mibextid=ZbWKwL" class="fa fa-facebook" aria-label="icon"  target="_blank" rel="noopener"></a></i> 
+                <i ><a href="https://twitter.com/JRNRVU?t=ZWFReDSMYLKpB2xBM8KuOw&s=09" class="fa fa-twitter" aria-label="icon" target="_blank" rel="noopener"></a></i> 
+                <i><a href="https://instagram.com/jrnrvu?igshid=NjIwNzIyMDk2Mg==" class="fa fa-instagram" aria-label="icon" target="_blank" rel="noopener"></a></i> 
+            </div>
+    </section>
+
+
+    <script>
+        // javaScript for Toggle menu
+    
+    
+        let navLink = document.getElementById("navLinks")
+    
+    function showMenu() {
+            navLink.style.right = "0px";
+        }
+    function hideMenu() {
+            navLink.style.right = "-200px";
+        }
+    </script>
+
+    <script>
+        // Comment form -> backend connect
+        document.getElementById('commentForm').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            const statusEl = document.getElementById('commentStatus');
+            const payload = {
+                name: document.getElementById('cname').value,
+                email: document.getElementById('cemail').value,
+                comment: document.getElementById('ccomment').value
+            };
+
+            statusEl.style.color = "#777";
+            statusEl.textContent = "Posting...";
+
+            try {
+                const res = await fetch('/api/comments', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+
+                if (data.success) {
+                    statusEl.style.color = "green";
+                    statusEl.textContent = data.message;
+                    e.target.reset();
+                } else {
+                    statusEl.style.color = "red";
+                    statusEl.textContent = data.error || "Kuch error aa gaya, dobara try karein";
+                }
+            } catch (err) {
+                statusEl.style.color = "red";
+                statusEl.textContent = "Server se connect nahi ho paya. Backend chal raha hai na?";
+            }
+        });
+    </script>
+
+</body>
+
+</html>
